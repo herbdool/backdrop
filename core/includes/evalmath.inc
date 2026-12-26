@@ -422,7 +422,7 @@ class EvalMath {
    * @param array $vars
    *   Variables list.
    */
-  private function pfx(array $tokens, array $vars = array()) {
+  private function pfx($tokens, array $vars = array()) {
 
     if ($tokens == FALSE) return FALSE;
 
